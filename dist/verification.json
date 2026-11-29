@@ -1,0 +1,82 @@
+{
+  "examples": [
+    {
+      "kind": "tb3",
+      "panels": 768,
+      "seconds": 2.7763318370000003,
+      "residual": 4.761835006036241e-10,
+      "holdoutRms": 0.04151545461307497,
+      "holdoutMax": 0.3876270709596473,
+      "netSource": 0.0029101617320162333,
+      "paths": 36,
+      "stopped": 0
+    },
+    {
+      "kind": "akinci",
+      "panels": 768,
+      "seconds": 2.6017070159999998,
+      "residual": 8.19353192246753e-10,
+      "holdoutRms": 0.04099494288127726,
+      "holdoutMax": 0.3755017178460438,
+      "netSource": 0.0017950208211115679,
+      "paths": 36,
+      "stopped": 0
+    },
+    {
+      "kind": "kizilelma",
+      "panels": 768,
+      "seconds": 2.6653017539999992,
+      "residual": 4.6201468651791755e-10,
+      "holdoutRms": 0.036494803050820354,
+      "holdoutMax": 0.4399549839075734,
+      "netSource": 0.0014008035839567408,
+      "paths": 36,
+      "stopped": 0
+    }
+  ],
+  "validation": {
+    "type": "validation",
+    "levels": [
+      {
+        "panels": 20,
+        "residual": 2.1293898486434879e-16,
+        "velocityRms": 0.05461712624982412,
+        "velocityMax": 0.07052342696906622,
+        "cpRms": 0.06536303413557118
+      },
+      {
+        "panels": 80,
+        "residual": 4.915180440080685e-16,
+        "velocityRms": 0.002220258806848891,
+        "velocityMax": 0.0030115587404397084,
+        "cpRms": 0.002689276788034495
+      },
+      {
+        "panels": 320,
+        "residual": 5.2682723716694375e-12,
+        "velocityRms": 0.007479039342794838,
+        "velocityMax": 0.009425184483358433,
+        "cpRms": 0.008597101413052687
+      },
+      {
+        "panels": 1280,
+        "residual": 1.0842708277404366e-10,
+        "velocityRms": 0.005937907435626008,
+        "velocityMax": 0.007494678275830806,
+        "cpRms": 0.006835551908848581
+      },
+      {
+        "panels": 5120,
+        "residual": 1.4308441321213956e-10,
+        "velocityRms": 0.003510714047590114,
+        "velocityMax": 0.004433593961275259,
+        "cpRms": 0.0040470449696109545
+      }
+    ],
+    "meshFamily": "Nested uniform icosahedron refinements: 20, 80, 320, 1280, 5120 triangles",
+    "at": "r/R=1.5, 24 meridional samples",
+    "reference": "u/U = ex(1+R³/(2r³)) − 3R³x rvec/(2r⁵)",
+    "coarseMeshNote": "Coarse-grid error is not monotonic; geometric and discretization errors can cancel. Convergence criterion uses the final two refinements.",
+    "passed": true
+  }
+}
