@@ -16,7 +16,7 @@ docker compose up --build
 
 Open **http://localhost:8080**. Upload a closed STL or choose an example, set physical units and flow conditions, then calculate. The same page serves the local API and the 3D view. OpenFOAM jobs are queued, can be cancelled, and expose the actual case and logs for download. No API key or paid service is needed.
 
-The compose file binds to loopback and caps the service at 2 CPUs / 3 GB. Coarse runs here used about 100,000–120,000 cells. Standard/fine meshes can take substantially longer and need more memory; raise limits for those runs. GPU acceleration is optional for display and is not required by the CFD solver. Docker builds for the host architecture; the Debian package is available for amd64 and arm64. The container build itself was not executable in the development environment, which had no Docker daemon; the same packaged OpenFOAM version and Python backend were executed natively on Debian 13.
+The compose file binds to loopback and caps the service at 2 CPUs / 3 GB. Coarse runs here used about 100,000–120,000 cells. Standard/fine meshes can take substantially longer and need more memory; raise limits for those runs. GPU acceleration is optional for display and is not required by the CFD solver. Docker builds for the host architecture; the Debian package is available for amd64 and arm64. The amd64 Docker image build and real viscous channel test also passed in [GitHub Actions](https://github.com/alihanarica/flow-lab-cfd/actions/runs/46223450205). ARM64 has not been executed here.
 
 For a static view of the included results, without a CFD service:
 

@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "cec024b81f075d89ef849a9a4709e01c23435c6b",
+  "runURL": "https://github.com/alihanarica/flow-lab-cfd/actions/runs/46223450205",
+  "status": "success",
+  "architecture": "amd64",
+  "numericalAndContracts": "passed",
+  "dockerBuild": "passed",
+  "realViscousPoiseuilleBenchmark": "passed",
+  "arm64": "not tested",
+  "nativeWebGL": "not tested"
+}
