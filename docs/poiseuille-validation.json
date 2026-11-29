@@ -1,0 +1,45 @@
+{
+  "benchmark": "Viscous pressure-driven planar Poiseuille channel",
+  "levels": [
+    {
+      "residuals": {
+        "Ux": 6.7963440118e-12,
+        "Uy": 0.021797593717,
+        "p": 9.59630118466e-12
+      },
+      "maximumCrossStreamSpeed": 9.870310948775773e-13,
+      "lastLocalContinuityError": 7.2307430467e-13,
+      "lastGlobalContinuityError": -6.28784599425e-14,
+      "ny": 16,
+      "cells": 1280,
+      "relativeL2VelocityError": 0.005348817393547173,
+      "maximumAbsoluteVelocityError": 0.00244140625,
+      "solverResidualControlPassed": false,
+      "meshCheckPassed": true,
+      "reference": "U(y)=\u0394p/(2\u03c1\u03bdL) y(H\u2212y); H=1m, L=20m, \u0394p/\u03c1=1 m\u00b2/s\u00b2, \u03bd=.01 m\u00b2/s",
+      "sampleAt": "x=10m; finite-volume cell centres"
+    },
+    {
+      "residuals": {
+        "Ux": 4.28099324702e-08,
+        "Uy": 0.004154510143,
+        "p": 5.31753940226e-10
+      },
+      "maximumCrossStreamSpeed": 1.1279785105955398e-08,
+      "lastLocalContinuityError": 2.22123796941e-13,
+      "lastGlobalContinuityError": -1.55634445324e-14,
+      "ny": 32,
+      "cells": 2560,
+      "relativeL2VelocityError": 0.0013326970375118277,
+      "maximumAbsoluteVelocityError": 0.0006101951003074646,
+      "solverResidualControlPassed": false,
+      "meshCheckPassed": true,
+      "reference": "U(y)=\u0394p/(2\u03c1\u03bdL) y(H\u2212y); H=1m, L=20m, \u0394p/\u03c1=1 m\u00b2/s\u00b2, \u03bd=.01 m\u00b2/s",
+      "sampleAt": "x=10m; finite-volume cell centres"
+    }
+  ],
+  "passed": true,
+  "criterion": "checkMesh; streamwise and pressure residual <1e-6; max absolute cross-stream speed <1e-6 m/s; local continuity <1e-8; fine relative velocity L2 error <0.5%; decreasing error on refinement",
+  "zeroComponentNote": "The analytic transverse velocity is zero, so its normalized component residual is unsuitable near roundoff. Raw SIMPLE residualControl status is preserved; the benchmark gates measured absolute transverse speed instead.",
+  "scope": "Validates laminar viscous finite-volume solver/wiring; not the aircraft SST model or aircraft performance."
+}

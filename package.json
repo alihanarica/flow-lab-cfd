@@ -1,0 +1,1 @@
+{"name":"flow-lab","private":true,"type":"module","scripts":{"test":"node tests/numerics.mjs"}}

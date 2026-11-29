@@ -1,0 +1,12 @@
+services:
+  flowlab:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - flowlab-runs:/app/runs
+    mem_limit: 3g
+    cpus: 2
+    restart: unless-stopped
+volumes:
+  flowlab-runs:

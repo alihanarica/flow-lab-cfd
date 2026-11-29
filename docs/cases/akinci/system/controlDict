@@ -1,0 +1,13 @@
+FoamFile
+{ version 2.0; format ascii; class dictionary; object controlDict; }
+application simpleFoam;
+startFrom startTime; startTime 0; stopAt endTime; endTime 1000; deltaT 1;
+writeControl timeStep; writeInterval 1000; purgeWrite 1; writeFormat ascii; writePrecision 10; writeCompression off;
+timeFormat general; timePrecision 8; runTimeModifiable false;
+functions
+{
+ forces
+ { type forces; libs ("libforces.so"); patches (body); rho rhoInf; rhoInf 1.225000018124288; pRef 0; CofR (0 0 1.00999999); log true; writeControl timeStep; writeInterval 10; }
+ yPlus
+ { type yPlus; libs ("libfieldFunctionObjects.so"); writeControl timeStep; writeInterval 50; log true; }
+}

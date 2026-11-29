@@ -1,0 +1,117 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+
+
+
+
+
+--> FOAM Warning : 
+    From function Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 494
+    PWD is not the cwd() - reverting to physical description
+I/O    : uncollated
+
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+Enabling all (cell, face, edge, point) topology checks.
+
+Enabling user-defined geometry checks.
+
+Time = 0
+
+Mesh stats
+    points:           117524
+    faces:            325595
+    internal faces:   311646
+    cells:            104215
+    faces per cell:   6.11467639
+    boundary patches: 4
+    point zones:      0
+    face zones:       0
+    cell zones:       0
+
+Overall number of cells of each type:
+    hexahedra:     99057
+    prisms:        224
+    wedges:        0
+    pyramids:      0
+    tet wedges:    4
+    tetrahedra:    0
+    polyhedra:     4930
+    Breakdown of polyhedra by number of faces:
+        faces   number of cells
+            4   157
+            5   229
+            6   1540
+            9   2096
+           12   597
+           15   292
+           18   19
+
+Checking topology...
+    Boundary definition OK.
+    Cell to face addressing OK.
+    Point usage OK.
+    Upper triangular ordering OK.
+    Face vertices OK.
+    Topological cell zip-up check OK.
+    Face-face connectivity OK.
+    Number of regions: 1 (OK).
+
+Checking patch topology for multiply connected surfaces...
+                   Patch    Faces   Points                  Surface topology
+                   inlet     1296     1369  ok (non-closed singly connected)
+                  outlet     1296     1369  ok (non-closed singly connected)
+                farfield     8352     8496  ok (non-closed singly connected)
+                    body     3005     3249      ok (closed singly connected)
+
+Checking faceZone topology for multiply connected surfaces...
+    No faceZones found.
+
+Checking basic cellZone addressing...
+    No cellZones found.
+
+Checking geometry...
+    Overall domain bounding box (-46.18768311 -42.01268394 -41.52133867) (88.20036602 42.01268394 42.50402716)
+    Mesh has 3 geometric (non-empty/wedge) directions (1 1 1)
+    Mesh has 3 solution (non-empty) directions (1 1 1)
+    Boundary openness (5.308688994e-16 -2.171770004e-15 -1.963606133e-15) OK.
+    Max cell openness = 3.291919833e-16 OK.
+    Max aspect ratio = 7.508900012 OK.
+    Minimum face area = 0.001593538065. Maximum face area = 5.460273852.  Face area magnitudes OK.
+    Min volume = 0.0003593673049. Max volume = 12.67217548.  Total volume = 948808.8572.  Cell volumes OK.
+    Mesh non-orthogonality Max: 57.06719398 average: 6.414882152
+    Non-orthogonality check OK.
+    Face pyramids OK.
+    Max skewness = 2.952628585 OK.
+    Coupled point location match (average 0) OK.
+Checking faces in error :
+    non-orthogonality >  65 degrees                        : 0
+    faces with face pyramid volume < 1e-15                 : 0
+    faces with face-decomposition tet quality < 1e-15      : 0
+    faces with concavity >  80 degrees                     : 0
+    faces with skewness >   3 (internal) or   3 (boundary) : 0
+    faces with interpolation weights (0..1)  <  0.02       : 0
+    faces with volume ratio of neighbour cells <  0.01     : 0
+    faces with face twist <  0.02                          : 0
+    faces on cells with determinant < 0.001                : 0
+
+Mesh OK.
+
+End
+

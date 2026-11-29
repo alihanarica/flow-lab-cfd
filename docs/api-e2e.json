@@ -1,0 +1,9 @@
+{
+  "apiEndToEndPassed": true,
+  "engine": "OpenFOAM v1912 simpleFoam / kOmegaSST",
+  "cells": 135749,
+  "iterations": 80,
+  "converged": false,
+  "paths": 72,
+  "caseArchiveBytes": 14980633
+}

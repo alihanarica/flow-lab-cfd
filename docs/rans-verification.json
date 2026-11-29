@@ -1,0 +1,50 @@
+[
+  {
+    "model": "tb3",
+    "cells": 104215,
+    "iterations": 263,
+    "converged": true,
+    "maximumVelocityInitialResidual": 9.818651926e-06,
+    "boundaryLayers": {
+      "wallFaces": 3005,
+      "meanLayerCount": 0.0,
+      "reportedMeanThicknessMetres": 0.0,
+      "hasAnyLayers": false,
+      "requested": 3
+    },
+    "extendedGeometryChecksPassed": false,
+    "surfaceSTLSha256": "b7add73b96dc458a3055d58e8ef9486ea3aef416bfa81b065ae9701b40ca8c66"
+  },
+  {
+    "model": "akinci",
+    "cells": 104288,
+    "iterations": 407,
+    "converged": true,
+    "maximumVelocityInitialResidual": 9.78319631e-06,
+    "boundaryLayers": {
+      "wallFaces": 3160,
+      "meanLayerCount": 0.0,
+      "reportedMeanThicknessMetres": 0.0,
+      "hasAnyLayers": false,
+      "requested": 3
+    },
+    "extendedGeometryChecksPassed": false,
+    "surfaceSTLSha256": "8ef648aa0af64a602a616892d82594ec91ca5c488e29488433c8562de90394a9"
+  },
+  {
+    "model": "kizilelma",
+    "cells": 120079,
+    "iterations": 274,
+    "converged": true,
+    "maximumVelocityInitialResidual": 9.990597849e-06,
+    "boundaryLayers": {
+      "wallFaces": 6131,
+      "meanLayerCount": 0.0,
+      "reportedMeanThicknessMetres": 0.0,
+      "hasAnyLayers": false,
+      "requested": 3
+    },
+    "extendedGeometryChecksPassed": false,
+    "surfaceSTLSha256": "0e955b28a15e091c69e79dbc06dc8e2f0b51a03d8ec86d5bba578560ae17058a"
+  }
+]
