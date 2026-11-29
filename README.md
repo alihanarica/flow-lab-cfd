@@ -1,5 +1,9 @@
 # Flow Lab CFD
 
+[![Verify](https://github.com/alihanarica/flow-lab-cfd/actions/workflows/verify.yml/badge.svg)](https://github.com/alihanarica/flow-lab-cfd/actions/workflows/verify.yml)
+
+**In plain words:** load a 3D model, for example an aircraft, and see how air flows around it: speed, pressure and streamlines. CFD (computational fluid dynamics) means the computer solves the equations of airflow instead of a wind tunnel; here that work is done by OpenFOAM, the open-source solver used in industry and research, and the browser shows the result in 3D.
+
 Browser-based 3D inspection of STL geometry and airflow, with a real OpenFOAM finite-volume viscous CFD backend. The web page is the interface; OpenFOAM runs on your computer or server. A static preview can display the included, actually computed example fields.
 
 ![Flow Lab CFD: TB3 geometry, computed airflow streamlines, STL controls and solver diagnostics](docs/screenshots/tb3-airflow.jpg)
