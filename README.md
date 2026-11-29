@@ -2,7 +2,27 @@
 
 Browser-based 3D inspection of STL geometry and airflow, with a real OpenFOAM finite-volume viscous CFD backend. The web page is the interface; OpenFOAM runs on your computer or server. A static preview can display the included, actually computed example fields.
 
+![Flow Lab CFD: TB3 geometry, computed airflow streamlines, STL controls and solver diagnostics](docs/screenshots/tb3-airflow.jpg)
+
+*TB3: recorded OpenFOAM RANS velocity field at 50 m/s and 4° angle of attack; 104,215 volume cells. Colours indicate speed relative to the freestream. This is an actual application screenshot.*
+
 **The aircraft are unofficial, photo-informed reconstructions, not manufacturer CAD. The included coarse runs are solver demonstrations, not validated aircraft performance predictions.**
+
+<details>
+<summary>More screenshots: pressure, volume mesh and Kızılelma</summary>
+
+![Akıncı: computed wall-pressure coefficient and a cut through the finite-volume mesh](docs/screenshots/akinci-pressure-mesh.jpg)
+
+*Akıncı: solved wall-pressure coefficient Cp and a cross-section through the actual volume mesh; 104,288 cells.*
+
+![Kızılelma: reconstructed airframe and computed airflow streamlines](docs/screenshots/kizilelma-airflow.jpg)
+
+*Kızılelma: recorded RANS streamlines around the reconstructed airframe; 120,079 cells.*
+
+All three screenshots show the bundled coarse demonstrations. Their prism layers did not survive meshing; near-wall resolution and aircraft performance remain unvalidated. See the measured-status and verification sections below.
+
+</details>
+
 
 ## Run the full application
 
