@@ -1,0 +1,85 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : /workspace/scratch/8201707e85d3/openfoam/usr/bin/surfaceCheck -checkSelfIntersection constant/triSurface/body.stl -case <case>
+Date   : Nov 29 2026
+Time   : 06:33:45
+Host   : <redacted>
+PID    : <redacted>
+--> FOAM Warning : 
+    From function Foam::fileName Foam::cwd_L()
+    in file POSIX.C at line 494
+    PWD is not the cwd() - reverting to physical description
+I/O    : uncollated
+Case   : <case>
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surface from "constant/triSurface/body.stl" ...
+
+Statistics:
+Triangles    : 3388 in 1 region(s)
+Vertices     : 1694
+Bounding Box : (-4.175 -7.00211 -0.7) (4.175 7.00211 1.68269)
+
+Region	Size
+------	----
+patch0	3388
+
+
+Surface has no illegal triangles.
+
+Triangle quality (equilateral=1, collapsed=0):
+    0 .. 0.05  : 0.40791
+    0.05 .. 0.1  : 0.11157
+    0.1 .. 0.15  : 0.112161
+    0.15 .. 0.2  : 0.0743802
+    0.2 .. 0.25  : 0.0206612
+    0.25 .. 0.3  : 0.0112161
+    0.3 .. 0.35  : 0.00678867
+    0.35 .. 0.4  : 0.00531287
+    0.4 .. 0.45  : 0.00295159
+    0.45 .. 0.5  : 0.00590319
+    0.5 .. 0.55  : 0.00413223
+    0.55 .. 0.6  : 0.00472255
+    0.6 .. 0.65  : 0.00472255
+    0.65 .. 0.7  : 0.0144628
+    0.7 .. 0.75  : 0.0171192
+    0.75 .. 0.8  : 0.0363046
+    0.8 .. 0.85  : 0.033353
+    0.85 .. 0.9  : 0.0321724
+    0.9 .. 0.95  : 0.0339433
+    0.95 .. 1  : 0.0602125
+
+    min 5.18112e-10 for triangle 1791
+    max 0.999245 for triangle 3133
+
+Edges:
+    min 1.34114e-05 for edge 3107 points (3.50322 -0.0345751 1.56331)(3.50321 -0.0345764 1.56331)
+    max 3.21813 for edge 2071 points (-0.924264 -5.39655 0.183606)(-1.22518 -2.19619 0.0302036)
+
+Checking for points less than 1e-6 of bounding box ((8.35 14.0042 2.38269) metre) apart.
+    small edge between points 1236 (3.77821 0.000176573 1.56307) and 1237 (3.77819 0.000178866 1.56307) distance:1.49587e-05
+Found 1 nearby points.
+
+Surface is closed. All edges connected to two faces.
+
+Number of unconnected parts : 1
+
+Number of zones (connected area with consistent normal) : 1
+
+Checking self-intersection.
+Surface is not self-intersecting
+
+
+End
+

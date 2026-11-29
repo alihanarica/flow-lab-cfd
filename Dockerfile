@@ -1,5 +1,5 @@
 FROM python:3.13-slim-trixie
-RUN apt-get update && apt-get install -y --no-install-recommends openfoam=1912.200626-3+b1 libopenfoam=1912.200626-3+b1 && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y --no-install-recommends openfoam=1912.200626-3+b1 libopenfoam=1912.200626-3+b1 libgl1 libxrender1 libsm6 libxext6 && rm -rf /var/lib/apt/lists/*
 ENV WM_PROJECT_DIR=/usr/share/openfoam WM_PROJECT_VERSION=v1912 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY requirements.txt ./

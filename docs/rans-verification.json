@@ -46,5 +46,21 @@
     },
     "extendedGeometryChecksPassed": false,
     "surfaceSTLSha256": "0e955b28a15e091c69e79dbc06dc8e2f0b51a03d8ec86d5bba578560ae17058a"
+  },
+  {
+    "model": "tb3-standard",
+    "cells": 543088,
+    "iterations": 700,
+    "converged": false,
+    "maximumVelocityInitialResidual": 0.000301057789,
+    "boundaryLayers": {
+      "wallFaces": 24753,
+      "meanLayerCount": 3.21,
+      "reportedMeanThicknessMetres": 0.00938,
+      "hasAnyLayers": true,
+      "requested": 6
+    },
+    "extendedGeometryChecksPassed": false,
+    "surfaceSTLSha256": "b7add73b96dc458a3055d58e8ef9486ea3aef416bfa81b065ae9701b40ca8c66"
   }
 ]

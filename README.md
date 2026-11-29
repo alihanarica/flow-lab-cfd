@@ -24,7 +24,7 @@ For a static view of the included results, without a CFD service:
 python3 -m http.server 8080 --directory dist --bind 127.0.0.1
 ```
 
-Static examples are **50 m/s, α = 4°, β = 0°, ISA sea level, preview mesh**. Changing those conditions requires a new OpenFOAM job in the full application. The UI labels recorded results; it never silently rescales them or substitutes potential flow for a failed CFD run.
+Static examples are **50 m/s, α = 4°, β = 0°, ISA sea level, preview mesh**; TB3 also has a recorded standard-grid experiment. Changing those conditions requires a new OpenFOAM job in the full application. The UI labels recorded results; it never silently rescales them or substitutes potential flow for a failed CFD run.
 
 ## What changed in v2
 
@@ -64,6 +64,9 @@ All three included preview fields were actually generated with the backend and p
 | TB3 | 104,215 | 263 | 9.82 × 10⁻⁶ | Passed |
 | Akıncı | 104,288 | 407 | 9.78 × 10⁻⁶ | Passed |
 | Kızılelma | 120,079 | 274 | 9.99 × 10⁻⁶ | Passed |
+| TB3 standard experiment | 543,088 | 700 | 3.01 × 10⁻⁴ | **Not converged** |
+
+The separate TB3 standard experiment retained an average **3.21 prism layers** (6 requested), but did not converge in 700 iterations. Extended geometry checks also flagged small-determinant and low-interpolation-weight cells. It is included as an explicitly unconverged experiment, not a successful grid-independence result.
 
 **Important limitations of those previews:** no requested prism layers survived meshing; near-wall gradients are under-resolved. Extended geometry checks flag concave polyhedral cells even though the configured topology/quality checks pass. These facts are present in each result's diagnostics and shown by the UI. A converged algebraic solution is not a mesh-independent or experimentally validated solution. Do not infer lift, drag, stall margin or actual aircraft performance from these previews.
 

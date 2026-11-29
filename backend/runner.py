@@ -51,7 +51,9 @@ def run_case(case,mesh=None,params=None,callback=lambda **k:None,cancelled=lambd
     case=Path(case)
     if mesh is not None:make_case(case,mesh,params or {})
     started=time.monotonic()
-    run_stage(case,['surfaceCheck','-checkSelfIntersection','constant/triSurface/body.stl'],'surfaceCheck',callback,cancelled)
+    surface=run_stage(case,['surfaceCheck','-checkSelfIntersection','constant/triSurface/body.stl'],'surfaceCheck',callback,cancelled)
+    if 'Surface is closed.' not in surface or 'Surface is not self-intersecting' not in surface:
+        raise RuntimeError('Surface closure/self-intersection check did not pass. Inspect log.surfaceCheck; no mesh or solution released.')
     run_stage(case,['blockMesh'],'blockMesh',callback,cancelled)
     run_stage(case,['surfaceFeatureExtract'],'surfaceFeatureExtract',callback,cancelled)
     meshing=run_stage(case,['snappyHexMesh','-overwrite'],'snappyHexMesh',callback,cancelled)
